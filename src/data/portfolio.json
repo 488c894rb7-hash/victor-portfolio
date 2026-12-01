@@ -1,0 +1,59 @@
+{
+  "reel": "",
+  "cfg": {
+    "email": "victoraguda090@gmail.com",
+    "wa": "2347078589029",
+    "ig": "https://www.instagram.com/uunnknowwn1?knvt=d3dudXJlOTkzNmI0&utm_source=qr",
+    "li": "https://www.linkedin.com/in/aguda-victor-50a0283b1"
+  },
+  "items": [
+    {
+      "id": "a4",
+      "title": "Talking Head Edit",
+      "cat": "Talking Head Video Edit",
+      "desc": "Clean, tight cuts that keep the speaker engaging.",
+      "url": "",
+      "thumb": ""
+    },
+    {
+      "id": "a3",
+      "title": "On Set: Behind the scene",
+      "cat": "Behind the Scenes",
+      "desc": "The people and process behind a production day.",
+      "url": "",
+      "thumb": ""
+    },
+    {
+      "id": "a1",
+      "title": "Midnight Lagos",
+      "cat": "Cinematic Edits",
+      "desc": "A moody night-time city film cut to rhythm and colour.",
+      "url": "",
+      "thumb": ""
+    },
+    {
+      "id": "a2",
+      "title": "Fashion Weekend Aftermovie",
+      "cat": "Event Highlights",
+      "desc": "Three days of energy distilled into ninety seconds.",
+      "url": "",
+      "thumb": ""
+    },
+    {
+      "id": "a5",
+      "title": "Neon Rhythm",
+      "cat": "Music Videos",
+      "desc": "Beat-matched cuts, motion graphics and a bold grade.",
+      "url": "",
+      "thumb": ""
+    },
+    {
+      "id": "a6",
+      "title": "The Long Way Home",
+      "cat": "Creative Storytelling",
+      "desc": "A short story told through image, sound and silence.",
+      "url": "",
+      "thumb": ""
+    }
+  ]
+}
