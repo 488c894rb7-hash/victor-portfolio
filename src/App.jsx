@@ -19,7 +19,7 @@ export default function App() {
     <>
       <Nav />
       <Hero />
-      <Showreel url={data.reel} />
+      {data.reel && <Showreel url={data.reel} />}
       <Work items={data.items} onOpen={setOpen} />
       <About />
       <Skills />
